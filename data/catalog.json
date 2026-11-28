@@ -1,0 +1,14 @@
+{
+  "title": "AI MSc",
+  "semesters": [
+    {
+      "id": "fall-2026",
+      "title": "Fall 2026",
+      "term": "1405–1406 · semester 1",
+      "pages": "https://alinikkhah2001.github.io/MSc_Fall_2026/",
+      "repo": "https://github.com/AliNikkhah2001/MSc_Fall_2026",
+      "summary": "Deep Generative Models, Security and Privacy in ML, Machine Learning Theory, and ML Systems Engineering.",
+      "catalog": "https://alinikkhah2001.github.io/MSc_Fall_2026/data/catalog.json"
+    }
+  ]
+}
