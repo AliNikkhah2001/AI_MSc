@@ -7,18 +7,46 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div class="wrap">
+<div class="wrap wide">
+  <div class="masthead">
+    <a class="brand" href="https://alinikkhah2001.github.io/AI_MSc/">AI MSc</a>
+  </div>
   <nav class="site" aria-label="Site">
     <a href="./" aria-current="page">AI MSc</a>
+    <a href="https://alinikkhah2001.github.io/MSc_Fall_2026/">Fall 2026</a>
+    <a href="worklog/">Work log</a>
   </nav>
   <p class="crumb">Sharif University of Technology · Artificial Intelligence</p>
   <h1>AI MSc</h1>
-  <p class="lede">Degree hub for semester archives and course sites. Semesters and courses are listed from a catalog so new terms appear here without rewriting the page shell.</p>
+  <p class="ornament">academic · classic · minimal</p>
+  <p class="lede dropcap">Degree hub for semester archives and course sites. One academic theme, shared calligraphy initials, calendars, and work logs across the masters study.</p>
   <div id="semesters" aria-live="polite">
     <p class="note">Loading semesters…</p>
   </div>
-  <p class="footer">Repository: <a href="https://github.com/AliNikkhah2001/AI_MSc">AliNikkhah2001/AI_MSc</a>.</p>
+  <h2>Degree calendar</h2>
+  <div id="academic-calendar" class="cal-shell" data-src="data/calendar.json" data-work-key="ai-msc-worklog">
+    <div class="cal-toolbar">
+      <h2 data-cal-month>Loading…</h2>
+      <div class="cal-nav">
+        <button type="button" data-cal-prev>Prev</button>
+        <button type="button" data-cal-today>Today</button>
+        <button type="button" data-cal-next>Next</button>
+      </div>
+    </div>
+    <div class="cal-grid" data-cal-grid></div>
+    <div class="cal-legend">
+      <span style="color:var(--thm)">Deadline</span>
+      <span style="color:var(--ok)">Lecture</span>
+      <span style="color:var(--warn)">Exam</span>
+      <span style="color:#3a4a6b">Work log</span>
+    </div>
+    <h2>Upcoming</h2>
+    <ul class="event-list" data-cal-list></ul>
+  </div>
+  <p class="footer">Repository: <a href="https://github.com/AliNikkhah2001/AI_MSc">AliNikkhah2001/AI_MSc</a>. <a href="worklog/">Degree work log</a>.</p>
+
 </div>
 <script src="assets/catalog.js" defer></script>
+<script src="assets/calendar.js" defer></script>
 </body>
 </html>
