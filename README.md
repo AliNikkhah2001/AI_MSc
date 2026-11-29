@@ -25,3 +25,8 @@ If a checkout is missing a nested repository:
 ```bash
 git submodule update --init --recursive
 ```
+
+## Unified academic theme
+
+All AI MSc course pages share an elite academic classic theme (local OFL Google Fonts, calligraphy drop caps, calendar, work log, homework prep, and study map). See `assets/FONTS.md`.
+
